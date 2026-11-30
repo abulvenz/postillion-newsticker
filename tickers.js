@@ -1,6 +1,63 @@
-export const lastUpdated = "2026-11-27T18:28:07.713Z";
+export const lastUpdated = "2026-11-30T21:41:23.427Z";
 export const tickers = 
 [
+ {
+  "content": "Mutterkuh-Rage und irre Kinder: Bertolt Brecht flieht vor BSE-Rind mit Kälbern",
+  "url": "https://www.der-postillon.com/2026/11/newsticker-2478.html",
+  "creators": [
+   "wso"
+  ],
+  "num": "2478",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEive3Ehp8wn3Erq46-qov8GQ4PHHGk6CGVqvQ7eBUHZVpaXPec742SY1LtDsbt1v6y33IxZk4Z8I4wmICbQLot4tClk39kChiU7ILRoZw8k0X8cPxUjEaHU6bXJm2C8eQpHxv2hQ3yO11eQZphYhNDFrT3olyTSmLC_DEjNP770SI1F-fPCyg1b7F6w9chZ/w1600/tickerkuhrage.jpg"
+ },
+ {
+  "content": "Breit gestreut: Bekiffter Winterdienstler gibt Anlagetipps",
+  "url": "https://www.der-postillon.com/2026/11/newsticker-2478.html",
+  "creators": [
+   "cbe"
+  ],
+  "num": "2478"
+ },
+ {
+  "content": "Hundehüte: Vierbeiner hortet gestohlene Kopfbedeckungen",
+  "url": "https://www.der-postillon.com/2026/11/newsticker-2478.html",
+  "creators": [
+   "s0l"
+  ],
+  "num": "2478"
+ },
+ {
+  "content": "Antalya: Türkischer Logistiker liefert nicht an Bergstationen",
+  "url": "https://www.der-postillon.com/2026/11/newsticker-2478.html",
+  "creators": [
+   "arc"
+  ],
+  "num": "2478"
+ },
+ {
+  "content": "Geht mit 69 in Rente: Prostituierte lehnt an letztem Arbeitstag alle anderen Stellungen ab",
+  "url": "https://www.der-postillon.com/2026/11/newsticker-2478.html",
+  "creators": [
+   "frcx"
+  ],
+  "num": "2478"
+ },
+ {
+  "content": "Zeugen Jan Hofers: Ex-Tagesschausprecher gründet Sekte",
+  "url": "https://www.der-postillon.com/2026/11/newsticker-2478.html",
+  "creators": [
+   "loc"
+  ],
+  "num": "2478"
+ },
+ {
+  "content": "Beispiellos: Lotteriegesellschaft verweigert Millionenauszahlung, weil es angeblich nur ein Testlauf war",
+  "url": "https://www.der-postillon.com/2026/11/newsticker-2478.html",
+  "creators": [
+   "rag"
+  ],
+  "num": "2478"
+ },
  {
   "content": "Sie machen Dorsch: Köche bereiten die ganze Nacht Fisch zu",
   "url": "https://www.der-postillon.com/2026/11/newsticker-2477.html",
