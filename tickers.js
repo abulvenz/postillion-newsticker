@@ -1,4 +1,4 @@
-export const lastUpdated = "2026-11-30T21:41:23.427Z";
+export const lastUpdated = "2026-12-01T21:57:26.075Z";
 export const tickers = 
 [
  {
@@ -114825,7 +114825,7 @@ export const tickers =
    "sjs"
   ],
   "num": "500",
-  "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_ueOpz_Q4fnQSRo8tyS1PEWdE5rLUk7YPC5DRQMfayDiDbBj3PgbcApvR_8idf_iTC7Pp0dOxtA7WrAuG9uXo4LXTUVStrvoOq06ZF0CLLsavDAsLBekxoQj7rWseSQosDWPhQuAw=w1600"
+  "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uZ9vYQBgMgjSHqxcOrYeZJK9RK02TwRAdcrh2tNYcrbvIDMUxq54GTBVvLkLOeP-9k4DhK84sM8Vgmiyg_Q9VCgzgf9-jH-FzJD7dH2T6MuhALpUo31vemeXCB7Ne5HTwdvJ1W1Q=w1600"
  },
  {
   "content": "Komplizierter Bruch: Ärzte kommen bei Visite auf keinen gemeinsamen Nenner",
