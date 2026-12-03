@@ -1,6 +1,63 @@
-export const lastUpdated = "2026-12-01T21:57:26.075Z";
+export const lastUpdated = "2026-12-03T10:41:10.968Z";
 export const tickers = 
 [
+ {
+  "content": "Ging auf sein Konto: Überweisungspanne von Bankmitarbeiter geklärt",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2479.html",
+  "creators": [
+   "kop"
+  ],
+  "num": "2479",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpk3_EX-3I_GECh7KtxbAAY6Y7Od0_Uy-RmLRdKZP_ZQvshiblhCj-Fmp-ksp_nmaAVpDpENIxFGBzp_PC5BiYVu5v-rkxsDeFwO8niSD12h8ulmgkorWScdKnjZ68oyZ06QKRyWOcraP_06cExszsf5YoKP5v-r1K9VM_uE2lL1bIeVhyphenhyphenxksQOiSFnFgW/w1600/tickeraufseinkonto1.jpg"
+ },
+ {
+  "content": "Dinah (4): Kleinwüchsiges Mädchen nur 29,7 x 21 cm groß",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2479.html",
+  "creators": [
+   "mta"
+  ],
+  "num": "2479"
+ },
+ {
+  "content": "Der Markenkern bleibt erhalten: IT-Unternehmen präsentiert Apfelrest als neues Logo",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2479.html",
+  "creators": [
+   "frcx"
+  ],
+  "num": "2479"
+ },
+ {
+  "content": "Essenziel: Mahlzeit soll sättigen",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2479.html",
+  "creators": [
+   "tky"
+  ],
+  "num": "2479"
+ },
+ {
+  "content": "Reisende soll man nicht auffalten: Sushiexperte gibt Tipps zu Onigiri-Verzehr unterwegs",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2479.html",
+  "creators": [
+   "hlb"
+  ],
+  "num": "2479"
+ },
+ {
+  "content": "Pizarro: Claudio bevorzugt italienische Nationalspeise ungebacken",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2479.html",
+  "creators": [
+   "kol"
+  ],
+  "num": "2479"
+ },
+ {
+  "content": "Einen Dämpfer verpasst: Teleshoppingjunkie wegen unvollständiger Küchenutensiliensammlung ganz kleinlaut",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2479.html",
+  "creators": [
+   "wrb"
+  ],
+  "num": "2479"
+ },
  {
   "content": "Mutterkuh-Rage und irre Kinder: Bertolt Brecht flieht vor BSE-Rind mit Kälbern",
   "url": "https://www.der-postillon.com/2026/11/newsticker-2478.html",
