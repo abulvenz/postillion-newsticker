@@ -1,6 +1,63 @@
-export const lastUpdated = "2026-12-03T10:41:10.968Z";
+export const lastUpdated = "2026-12-04T17:27:11.620Z";
 export const tickers = 
 [
+ {
+  "content": "Keiner schlug ihn: Abel gewann immer bei \"Mensch ärgere dich nicht\"",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2480.html",
+  "creators": [
+   "loc"
+  ],
+  "num": "2480",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM501dG2mBJKqf51MyVmloBxZ3PeiOc3_Sb9IxaE6OF7ecS233vHA0Df4Nfr5tjjaGDr1oFp-FWNop_RR33-kEgfz2Yh8k4F4IOuxBPF3v4fSN0WdNn-v846G4qv4GBSAuiq3BWKMt3YN8PaiRGtHU4Xc-uvz6svVibFRTHpdCra6V2xGHoKlWt-__Pl8E/w1600/tickerkeinerschlugihn.jpg"
+ },
+ {
+  "content": "\"Was hast du bloß angerichtet ?!\": Frau entsetzt über Kochversuch ihres Gatten",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2480.html",
+  "creators": [
+   "bfr"
+  ],
+  "num": "2480"
+ },
+ {
+  "content": "Die Triebbude von Panem: Jennifer Lawrence lehnt Hauptrolle in Sexfilm ab",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2480.html",
+  "creators": [
+   "hso"
+  ],
+  "num": "2480"
+ },
+ {
+  "content": "Oktoplus: Krake schreibt Newsticker +",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2480.html",
+  "creators": [
+   "frcx"
+  ],
+  "num": "2480"
+ },
+ {
+  "content": "Seine Tür steht immer offen: Schreiner nimmt Reklamationen an",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2480.html",
+  "creators": [
+   "sch"
+  ],
+  "num": "2480"
+ },
+ {
+  "content": "Musste Inkontinenz anmelden: Unternehmer uriniert",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2480.html",
+  "creators": [
+   "tom"
+  ],
+  "num": "2480"
+ },
+ {
+  "content": "\"Alle, Menschen, wär' denn Brüh' da?\": Friedrich Schiller will an leergefuttertem Buffet wenigstens noch Suppe ergattern",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2480.html",
+  "creators": [
+   "wso"
+  ],
+  "num": "2480"
+ },
  {
   "content": "Ging auf sein Konto: Überweisungspanne von Bankmitarbeiter geklärt",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2479.html",
