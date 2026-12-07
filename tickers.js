@@ -1,6 +1,63 @@
-export const lastUpdated = "2026-12-04T17:27:11.620Z";
+export const lastUpdated = "2026-12-07T22:09:27.877Z";
 export const tickers = 
 [
+ {
+  "content": "Frische Bärkluft: Lungenkranke fährt mit neuem Pelzmantel ins Sanatorium",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2481.html",
+  "creators": [
+   "viv"
+  ],
+  "num": "2481",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLqcshGr7Bgc3qPL_x6Fl3G9mn2DJ3NtW3VmcznPLYOLZWcWIpWCJQlnjjT_XcgkvH6E1c08Dk-JLa8q5H8qk2U4G1RFSO6_lWeikFpn7ndwqPshK4BexCNVoIkJePS8xiRsT_X0lAo3o-4KrvriNxNOZiGLNhyphenhyphenD1nVxDDcObybM7ut9hmnRaIXO4PLsKz/w1600/tickerbaerkluft.jpg"
+ },
+ {
+  "content": "Ein Kilobrie: Vogel fällt nach Käsemahl zu Boden",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2481.html",
+  "creators": [
+   "chö"
+  ],
+  "num": "2481"
+ },
+ {
+  "content": "Bremer Harfen: Musikhändler verschifft Instrumente nach Übersee",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2481.html",
+  "creators": [
+   "s0l"
+  ],
+  "num": "2481"
+ },
+ {
+  "content": "Alte fährt Raute: Betagte Merkel-Freundin chauffiert Ex-Kanzlerin",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2481.html",
+  "creators": [
+   "tei"
+  ],
+  "num": "2481"
+ },
+ {
+  "content": "Kaba Libre: Kleinkind konsumiert morgens Longdrink",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2481.html",
+  "creators": [
+   "evw"
+  ],
+  "num": "2481"
+ },
+ {
+  "content": "Aspik: Spielkarte mit Sülze beschmiert",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2481.html",
+  "creators": [
+   "rag"
+  ],
+  "num": "2481"
+ },
+ {
+  "content": "\"Wasch ma, Schienen leben länger!\": Calgon rät Bahn zur Reinigung maroder Gleise",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2481.html",
+  "creators": [
+   "wye"
+  ],
+  "num": "2481"
+ },
  {
   "content": "Keiner schlug ihn: Abel gewann immer bei \"Mensch ärgere dich nicht\"",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2480.html",
