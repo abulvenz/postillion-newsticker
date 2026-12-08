@@ -84,7 +84,7 @@ export const tickers =
   "num": "2480"
  },
  {
-  "content": "Oktoplus: Krake schreibt Newsticker +",
+  "content": "+ Oktoplus: Krake schreibt Newsticker +",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2480.html",
   "creators": [
    "frcx"
