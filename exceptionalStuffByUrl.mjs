@@ -276,7 +276,18 @@ export const exceptionalStuffByUrl = {
       "Claude Eckel: Franzose vertreibt Sanitärartikel",
       "Bungalows angezündet: Dumme Hooligans außerhalb des Stadions",
       "Pending: Matratzenlieferung steht noch aus",
-      "Zeilenumbruch: <br/>Patient<br/>lässt<br/>Freunde<br/>Gips<br/>beschriften"
+      "Zeilenumbruch: <br/>Patient<br/>lässt<br/>Freunde<br/>Gips<br/>beschriften",
+    ],
+  },
+  "https://www.der-postillon.com/2026/12/newsticker-2480.html": {
+    tickers: [
+      'Keiner schlug ihn: Abel gewann immer bei "Mensch ärgere dich nicht"',
+      '"Was hast du bloß angerichtet ?!": Frau entsetzt über Kochversuch ihres Gatten',
+      "Die Triebbude von Panem: Jennifer Lawrence lehnt Hauptrolle in Sexfilm ab",
+      "+ Oktoplus: Krake schreibt Newsticker +",
+      "Seine Tür steht immer offen: Schreiner nimmt Reklamationen an",
+      "Musste Inkontinenz anmelden: Unternehmer uriniert",
+      "\"Alle, Menschen, wär' denn Brüh' da?\": Friedrich Schiller will an leergefuttertem Buffet wenigstens noch Suppe ergattern",
     ],
   },
 };
