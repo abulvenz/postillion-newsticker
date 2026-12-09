@@ -47,25 +47,6 @@ const formatStand = (iso) => {
 
 const stand = formatStand(typeof lastUpdated !== "undefined" ? lastUpdated : null);
 
-window.onload = () => {
-  const tester = document.getElementById("footer");
-  window.onresize = window.onscroll = function () {
-    if (checkVisible(tester)) {
-      MAX += INCREMENT;
-      MAX = min(selection.length, MAX);
-      m.redraw();
-    }
-  };
-};
-
-function checkVisible(elm) {
-  var rect = elm.getBoundingClientRect();
-  var viewHeight = Math.max(
-    document.documentElement.clientHeight,
-    window.innerHeight
-  );
-  return !(rect.bottom < 0 || rect.top - viewHeight >= 0);
-}
 const themes = ["default", "dark"];
 let brightness = localStorage.getItem("brightness") || 0;
 let fuzzy = +localStorage.getItem("fuzzy") || 0;
@@ -101,6 +82,28 @@ const goDark = (p) => {
 
 goDark(brightness);
 
+/**
+ * CSV als echter Link (href + download) statt programmatischem a.click():
+ * iOS Safari ignoriert Klicks auf nicht eingehängte Download-Links.
+ * BOM, damit Excel/Numbers die Umlaute richtig lesen.
+ */
+let csvBlobUrl = null;
+const csvUrl = () => {
+  if (csvBlobUrl) return csvBlobUrl;
+  const q = (v) => '"' + String(v ?? "").replaceAll('"', '""') + '"';
+  const csv = tickers
+    .map((t) =>
+      [t.content, t.url, t.num, t.image, (t.creators || []).join("/")]
+        .map(q)
+        .join(",")
+    )
+    .join("\r\n");
+  csvBlobUrl = URL.createObjectURL(
+    new Blob(["\uFEFF" + csv], { type: "text/csv;charset=utf-8" })
+  );
+  return csvBlobUrl;
+};
+
 /** Page state */
 let range = 0;
 let search = "";
@@ -119,8 +122,8 @@ const parseQueryString = () => {
   const data = m.parseQueryString(window.location.search);
   range = +data.range || 0;
   search = data.search || "";
-  MAX = data.max || MAX;
-  byAuthor = data.byAuthor || [];
+  MAX = +data.max || MAX;
+  byAuthor = [].concat(data.byAuthor || []);
   console.log(data);
 };
 
@@ -232,7 +235,7 @@ const updateAuthors = () => {
     selection = selection.filter(
       (ticker) =>
         ticker.item.creators &&
-        ticker.item.creators.some((creator) => byAuthor.indexOf(creator) >= 0)
+        byAuthor.every((author) => ticker.item.creators.indexOf(author) >= 0)
     );
   }
 };
@@ -274,7 +277,17 @@ m.mount(document.body, {
           { href: "https://www.der-postillon.com/search/label/Newsticker" },
           "Hier"
         ),
-        " geht's zum Original auf der Postillon Seite"
+        " geht's zum Original auf der Postillon Seite. ",
+        a(
+          {
+            href:
+              "koautoren.html" +
+              (byAuthor.length
+                ? "?" + m.buildQueryString({ von: byAuthor[0] })
+                : ""),
+          },
+          "Wer kennt wen? 🕸️"
+        )
       )
     ),
     div.outerContainer.$wrapper(
@@ -305,7 +318,7 @@ m.mount(document.body, {
                   },
                   author
                 ),
-                idx < byAuthor.length - 1 ? "/" : "",
+                idx < byAuthor.length - 1 ? " & " : "",
               ])
             ),
             fuzzy
@@ -397,14 +410,25 @@ m.mount(document.body, {
           selection.length +
           ". ",
         MAX < selection.length
-          ? a(
-              {
-                onclick: () => {
-                  MAX = selection.length;
-                  buildQueryString();
+          ? div.buttonGroup(
+              button.small(
+                {
+                  onclick: () => {
+                    MAX = min(selection.length, MAX + INCREMENT);
+                    buildQueryString();
+                  },
                 },
-              },
-              "Zeige alle!"
+                "Weitere " + min(INCREMENT, selection.length - MAX) + " zeigen"
+              ),
+              button.small(
+                {
+                  onclick: () => {
+                    MAX = selection.length;
+                    buildQueryString();
+                  },
+                },
+                "Zeige alle!"
+              )
             )
           : null
       )
@@ -418,33 +442,7 @@ m.mount(document.body, {
       ),
       p(
         a(
-          {
-            onclick: () => {
-              const csv = tickers
-                .map(
-                  (ticker) =>
-                    '"' +
-                    ticker.content.replaceAll('"', '""') +
-                    '","' +
-                    ticker.url +
-                    '","' +
-                    ticker.num +
-                    '","' +
-                    (ticker.image || "") +
-                    '","' +
-                    ticker.creators.join("/") +
-                    '"'
-                )
-                .join("\n");
-              const blob = new Blob([csv], { type: "text/csv" });
-              const url = window.URL.createObjectURL(blob);
-
-              const a = document.createElement("a");
-              a.setAttribute("href", url);
-              a.setAttribute("download", "tickers.csv");
-              a.click();
-            },
-          },
+          { href: csvUrl(), download: "tickers.csv" },
           "Download aller Ticker als 🗜️ CSV"
         )
       ),
