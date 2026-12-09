@@ -1,6 +1,64 @@
-export const lastUpdated = "2026-12-07T22:09:27.877Z";
+export const lastUpdated = "2026-12-09T12:51:07.517Z";
 export const tickers = 
 [
+ {
+  "content": "Frühjahr war alles besser: Gärtner jammert beim Laubzusammenrechen",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2482.html",
+  "creators": [
+   "frcx"
+  ],
+  "num": "2482",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0jsyFW7PjPYnyCbgW17N3q3PuLlwBrENcVkPYPssYTlvy7sEW4w-dtuWk2h_FCyy5reI6uW4gj51RJ9Lym3hHsRrROWZVjR-NCKntMRX3jepE-rIJ2eRKbielAPl2rtFJBkZV1j94Jdq4_RTimarUQZQO3sbOhioZTGLBRmklMl4a9o4MSq4zBb-sLhFs/w1600/tickerfruehjahr.jpg"
+ },
+ {
+  "content": "Fürsten-Toom: Monaco bekommt Baumarkt",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2482.html",
+  "creators": [
+   "ttl"
+  ],
+  "num": "2482"
+ },
+ {
+  "content": "Lief ihm eiskalt den Rücken runter: Erinnerung an Thai-Massage lässt Mann erschaudern",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2482.html",
+  "creators": [
+   "sch"
+  ],
+  "num": "2482"
+ },
+ {
+  "content": "Pelzmandel: Warm angezogene Weihnachtsmarktbesucherin reklamiert verschimmelte Nuss",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2482.html",
+  "creators": [
+   "s0l"
+  ],
+  "num": "2482"
+ },
+ {
+  "content": "\"Isch schabe gar keine Auto\": Italiener trinkt lieber Kaffee, als Eis zu kratzen",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2482.html",
+  "creators": [
+   "sum"
+  ],
+  "num": "2482"
+ },
+ {
+  "content": "Auch Deutsche unter den Opern: Mehrere Gesangstheater eingestürzt",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2482.html",
+  "creators": [
+   "p2k",
+   "sge"
+  ],
+  "num": "2482"
+ },
+ {
+  "content": "Frühstück in Begriffen: Hotel bietet zusätzlich zur Übernachtung morgens Wortsalat, Satzteilchen, Silbentrennkost und bei Bedarf Kommasaufen an",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2482.html",
+  "creators": [
+   "bak"
+  ],
+  "num": "2482"
+ },
  {
   "content": "Frische Bärkluft: Lungenkranke fährt mit neuem Pelzmantel ins Sanatorium",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2481.html",
