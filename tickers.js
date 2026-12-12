@@ -1,6 +1,63 @@
-export const lastUpdated = "2026-12-09T23:43:04.918Z";
+export const lastUpdated = "2026-12-12T01:55:50.530Z";
 export const tickers = 
 [
+ {
+  "content": "Dafür braucht man Eier: Kahn bestellt Omelett in veganem Restaurant",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2483.html",
+  "creators": [
+   "sch"
+  ],
+  "num": "2483",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_gZwuw2yZjo3c0IA79y4XJGBMO9abJ-ucZwx1KBNoRlN5y_CghvUE0Q_OI6ylP68P2rNxkOA951xnYbkvgjyxIrFlYzSqALhWcc2iXX_GtLEOrwrvrcrpgPAzsWn4QopRSAmSLGYnW43GgbDKmN5v_sQCMwNrUGlh9ISiFu6tT6QaEBC9fkhVgUR3wRdA/w1600/tickerkahneier.jpg"
+ },
+ {
+  "content": "Gummipärchen: Swingerclubinhaber verteilt Süßigkeiten auf Latexparty",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2483.html",
+  "creators": [
+   "cbe"
+  ],
+  "num": "2483"
+ },
+ {
+  "content": "Nach dem Zufallsprinz Hieb: Thronfolgetombola führt zu Schlägerei",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2483.html",
+  "creators": [
+   "viv"
+  ],
+  "num": "2483"
+ },
+ {
+  "content": "Mea Culpa: Moderator verwechselt Dua Lipa mit Nina Chuba",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2483.html",
+  "creators": [
+   "arc"
+  ],
+  "num": "2483"
+ },
+ {
+  "content": "Siegmund: Erster AfD-Ministerpräsident kann sich Grinsen kaum verkneifen",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2483.html",
+  "creators": [
+   "nil"
+  ],
+  "num": "2483"
+ },
+ {
+  "content": "Pro Tauf' Strich: Akkordbaptist wird mit Marmelade entlohnt",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2483.html",
+  "creators": [
+   "kly"
+  ],
+  "num": "2483"
+ },
+ {
+  "content": "Krankenkassen planen schmerzhafte Einschnitte: Bei Operationen soll künftig auf Anästhesie verzichtet werden",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2483.html",
+  "creators": [
+   "sum"
+  ],
+  "num": "2483"
+ },
  {
   "content": "Frühjahr war alles besser: Gärtner jammert beim Laubzusammenrechen",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2482.html",
