@@ -3,8 +3,22 @@ import tagl from "tagl-mithril";
 
 import { tickers } from "./tickers";
 
-const { header, h3, div, a, input, small, p, span, hr, img, button, datalist, option, label } =
-  tagl(m);
+const {
+  header,
+  h3,
+  div,
+  a,
+  input,
+  small,
+  p,
+  span,
+  hr,
+  img,
+  button,
+  datalist,
+  option,
+  label,
+} = tagl(m);
 
 const norm = (name) => name.replaceAll("&nbsp;", "").trim();
 
@@ -20,7 +34,9 @@ tickers.forEach((ticker) => {
   const key = ticker.content.trim();
   if (seen.has(key)) return;
   seen.add(key);
-  const creators = [...new Set((ticker.creators || []).map(norm).filter(Boolean))];
+  const creators = [
+    ...new Set((ticker.creators || []).map(norm).filter(Boolean)),
+  ];
   creators.forEach((c) => {
     tickerCount[c] = (tickerCount[c] || 0) + 1;
     adj[c] = adj[c] || {};
@@ -76,7 +92,8 @@ const chain = (from, to) => {
 
 const coAuthors = (author) =>
   Object.keys(adj[author] || {}).sort(
-    (x, y) => adj[author][y].length - adj[author][x].length || x.localeCompare(y)
+    (x, y) =>
+      adj[author][y].length - adj[author][x].length || x.localeCompare(y)
   );
 
 const topPairs = authors
@@ -120,7 +137,10 @@ const searchLink = (names, text) =>
   a({ href: "index.html?" + m.buildQueryString({ byAuthor: names }) }, text);
 
 const authorLink = (name) =>
-  a.author({ onclick: () => setFrom(name), title: tickerCount[name] + " Ticker" }, name);
+  a.author(
+    { onclick: () => setFrom(name), title: tickerCount[name] + " Ticker" },
+    name
+  );
 
 const tickerLine = (ticker) =>
   div.ticker(
@@ -165,11 +185,18 @@ const chainView = () => {
     path.map(({ author, via }) => [
       via
         ? div.via(
-            small(via.length === 1 ? "gemeinsam:" : via.length + " gemeinsame Ticker, z. B.:"),
+            small(
+              via.length === 1
+                ? "gemeinsam:"
+                : via.length + " gemeinsame Ticker, z. B.:"
+            ),
             tickerLine(via[0])
           )
         : null,
-      div.node(authorLink(author), small(" (" + tickerCount[author] + " Ticker)")),
+      div.node(
+        authorLink(author),
+        small(" (" + tickerCount[author] + " Ticker)")
+      ),
     ]),
   ];
 };
@@ -211,14 +238,21 @@ const statsView = () => {
     hr(),
     h3("Rundumblick"),
     p(
-      authors.length + " Autor*innen, davon " + loners + " immer allein unterwegs. ",
+      authors.length +
+        " Autor*innen, davon " +
+        loners +
+        " immer allein unterwegs. ",
       "Von ",
       authorLink(hub),
-      " (" + tickerCount[hub] + " Ticker) aus erreichbar: " +
+      " (" +
+        tickerCount[hub] +
+        " Ticker) aus erreichbar: " +
         Object.keys(hist)
           .filter((d) => d > 0)
           .sort((x, y) => x - y)
-          .map((d) => hist[d] + " in " + d + (d == 1 ? " Schritt" : " Schritten"))
+          .map(
+            (d) => hist[d] + " in " + d + (d == 1 ? " Schritt" : " Schritten")
+          )
           .join(", ") +
         "."
     ),
@@ -226,7 +260,10 @@ const statsView = () => {
       div["col-sm-12 col-md-6"](
         p(small("Eingespielteste Duos")),
         topPairs.map(({ x, y, n }) =>
-          div.rank(span(authorLink(x), " & ", authorLink(y)), searchLink([x, y], n + " Ticker"))
+          div.rank(
+            span(authorLink(x), " & ", authorLink(y)),
+            searchLink([x, y], n + " Ticker")
+          )
         )
       ),
       div["col-sm-12 col-md-6"](
@@ -244,7 +281,10 @@ m.mount(document.body, {
     header(
       a.logo(
         { href: "index.html" },
-        img.logoIcon({ src: new URL("logo.svg", import.meta.url), alt: "Postillon Logo" }),
+        img.logoIcon({
+          src: new URL("logo.svg", import.meta.url),
+          alt: "Postillon Logo",
+        }),
         span.logo("Wer kennt wen?")
       )
     ),
@@ -252,13 +292,24 @@ m.mount(document.body, {
       p(
         small(
           "Zwei Autor*innen sind verbunden, wenn sie einen Ticker gemeinsam geschrieben haben. ",
-          "Wie bei der Erdős-Zahl, nur lustiger. ",
+          "Gezählt wie die ",
+          a(
+            { href: "https://de.wikipedia.org/wiki/Erd%C5%91s-Zahl" },
+            "Erdős-Zahl"
+          ),
+          ". ",
           a({ href: "index.html" }, "Zurück zur Suche")
         )
       ),
-      datalist({ id: "authors" }, authors.map((x) => option({ value: x }))),
+      datalist(
+        { id: "authors" },
+        authors.map((x) => option({ value: x }))
+      ),
       div.row(
-        div["col-sm-12 col-md-5"](label("Von"), authorInput(from, setFrom, "Autor*in")),
+        div["col-sm-12 col-md-5"](
+          label("Von"),
+          authorInput(from, setFrom, "Autor*in")
+        ),
         div["col-sm-12 col-md-5"](label("Nach"), authorInput(to, setTo, hub)),
         div["col-sm-12 col-md-2"](
           button.small(
