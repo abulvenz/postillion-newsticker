@@ -1,4 +1,4 @@
-export const lastUpdated = "2026-12-12T01:55:50.530Z";
+export const lastUpdated = "2026-12-13T08:06:27.218Z";
 export const tickers = 
 [
  {
