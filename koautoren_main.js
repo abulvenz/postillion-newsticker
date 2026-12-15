@@ -285,7 +285,7 @@ m.mount(document.body, {
           src: new URL("logo.svg", import.meta.url),
           alt: "Postillon Logo",
         }),
-        span.logo("Wer kennt wen?")
+        span.logo("Wer mit wem?")
       )
     ),
     div.outerContainer(

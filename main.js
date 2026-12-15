@@ -286,7 +286,7 @@ m.mount(document.body, {
                 ? "?" + m.buildQueryString({ von: byAuthor[0] })
                 : ""),
           },
-          "Wer kennt wen? 🕸️"
+          "Wer mit wem? 🕸️"
         )
       )
     ),
