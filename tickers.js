@@ -1,6 +1,63 @@
-export const lastUpdated = "2026-12-13T08:06:27.218Z";
+export const lastUpdated = "2026-12-15T05:41:52.371Z";
 export const tickers = 
 [
+ {
+  "content": "Bill liegend in Kauf genommen: Tom ließ zu, dass Bett samt Zwillingsbruder veräußert wird",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2484.html",
+  "creators": [
+   "p2k"
+  ],
+  "num": "2484",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmhyphenhyphenhc9GNF842y4IcazC6kfLbOUEiLiRBQYjsZO6cyTL6cqgHZxiJa5MevSBgYAd6XIz7whSrNsI63kX-rguYOMIa7kP5JyRaJqWEYs5hKh4C3Nl2QVe4tI-7sSCJd1pi2RdvGI-z6-bGvrC29lsGasJuuOMXq7iUDP-mUPbicJLroJ_d7NQNoLNh3H7os/w1600/tickerbill4.jpg"
+ },
+ {
+  "content": "Finden das Super: Tankstellenkunden begeistert von großen Hinweisschildern",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2484.html",
+  "creators": [
+   "rag"
+  ],
+  "num": "2484"
+ },
+ {
+  "content": "Shaun frisst: Schafschur auf nachmittags verschoben",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2484.html",
+  "creators": [
+   "ttl"
+  ],
+  "num": "2484"
+ },
+ {
+  "content": "Vorsitzender: CEO zeigt Angestellten korrekte Benutzung von Bürostuhl",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2484.html",
+  "creators": [
+   "kol"
+  ],
+  "num": "2484"
+ },
+ {
+  "content": "Hat keinen Rost: Edelstahlgrill unvollständig geliefert",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2484.html",
+  "creators": [
+   "oga"
+  ],
+  "num": "2484"
+ },
+ {
+  "content": "Sandrobbe: Sachse gewinnt Skulpturenwettbewerb an der Côte d'Azur",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2484.html",
+  "creators": [
+   "adl"
+  ],
+  "num": "2484"
+ },
+ {
+  "content": "\"Da! Windschief!\": Universalgenie wird auf Mängel bei erstem Architekturversuch hingewiesen",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2484.html",
+  "creators": [
+   "wrb"
+  ],
+  "num": "2484"
+ },
  {
   "content": "Dafür braucht man Eier: Kahn bestellt Omelett in veganem Restaurant",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2483.html",
