@@ -1,6 +1,63 @@
-export const lastUpdated = "2026-12-15T16:55:56.396Z";
+export const lastUpdated = "2026-12-16T19:09:21.125Z";
 export const tickers = 
 [
+ {
+  "content": "In der zweiten Klasse sitzengeblieben: Zwölfjähriger Grundschüler wacht in S-Bahn Depot auf",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2485.html",
+  "creators": [
+   "dtb"
+  ],
+  "num": "2485",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxQi8QWcBH_tqU9hl7zefSxWwNc7EXNr04SujvENgnqYdzX4vAGCUhTzxf-UGtGUFtBU9sogDyZkvY0H9AsBaeWyFzYYM-HDtRtpq0EbVBKMaczaVsJNrQ6uXxd7jjB0wBJHfSyR7mGHm9DXFAsmkewTF4S5YD1xqujtaRViYs447vF9TOY7oriOljBLhD/w1600/tickerzweiteklasse3.jpg"
+ },
+ {
+  "content": "Meine Nerven: Gestresste Mutter berichtet von eigenen Kindern",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2485.html",
+  "creators": [
+   "nil"
+  ],
+  "num": "2485"
+ },
+ {
+  "content": "Schaber nackt: Mann wurde Hose beim Eiskratzen heruntergezogen",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2485.html",
+  "creators": [
+   "kly"
+  ],
+  "num": "2485"
+ },
+ {
+  "content": "Kaiserschmarrn: Beckenbauer flunkert über sein Backtalent",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2485.html",
+  "creators": [
+   "frcx"
+  ],
+  "num": "2485"
+ },
+ {
+  "content": "Getragenes Stück: Mann gibt zu feierlicher Musik Unterhose in die Wäsche",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2485.html",
+  "creators": [
+   "ttl"
+  ],
+  "num": "2485"
+ },
+ {
+  "content": "Versah Che: Designer stattete Guevara mit Luxusartikeln aus",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2485.html",
+  "creators": [
+   "kop"
+  ],
+  "num": "2485"
+ },
+ {
+  "content": "Sportfreundestiller: Frau mit fragwürdigem Musikgeschmack versorgt ganze Babyturngruppe",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2485.html",
+  "creators": [
+   "wso"
+  ],
+  "num": "2485"
+ },
  {
   "content": "Bill liegend in Kauf genommen: Tom ließ zu, dass Bett samt Zwillingsbruder veräußert wird",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2484.html",
