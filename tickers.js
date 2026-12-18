@@ -1,6 +1,63 @@
-export const lastUpdated = "2026-12-16T19:09:21.125Z";
+export const lastUpdated = "2026-12-18T15:21:46.984Z";
 export const tickers = 
 [
+ {
+  "content": "Sand-Toupet: Frankreich-Urlauber vergisst Perücke am Strand",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2486.html",
+  "creators": [
+   "aaa"
+  ],
+  "num": "2486",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjF6H505UzFWu7k6LmNOkzIRg6WXRsS5Ahf3MDRClyrmG9jMg_I5ELtlVwz3L3iT-yj38baObUizmhnhqqG4zcYphw9Tv_KrcUODCzrah8hyuKgchixhZ_TUxCvJyy1e6Q0hamDvdUp4RntzvTtTxEKHel3L1SG1PCMVlVAg9pdrBz_zP3mi54Zs8q7lu5M/w1600/tickersandtoupet3.jpg"
+ },
+ {
+  "content": "Färbeamt-Ted: Sprechender Bär findet sicheren Job bei Kolorationsbehörde",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2486.html",
+  "creators": [
+   "sum"
+  ],
+  "num": "2486"
+ },
+ {
+  "content": "Sagt nur noch matt \"Yes\": Brite tut sich schwer bei Fischbrötchenwettessen",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2486.html",
+  "creators": [
+   "wso"
+  ],
+  "num": "2486"
+ },
+ {
+  "content": "Stierkampfarena: Blinzelwettbewerb füllt spanisches Stadion",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2486.html",
+  "creators": [
+   "dat"
+  ],
+  "num": "2486"
+ },
+ {
+  "content": "Inas Peak: Müller feiert Höhepunkt mit Sülze",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2486.html",
+  "creators": [
+   "p2k"
+  ],
+  "num": "2486"
+ },
+ {
+  "content": "Dämm-Pfeffer passt: Hexe erteilt Isoliersalz-Vertreter für Knusperhäuser eine Absage",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2486.html",
+  "creators": [
+   "loc"
+  ],
+  "num": "2486"
+ },
+ {
+  "content": "Echauffeur: Tesla-Autopilot regt sich über menschliche Verkehrsteilnehmer auf",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2486.html",
+  "creators": [
+   "dtb"
+  ],
+  "num": "2486"
+ },
  {
   "content": "In der zweiten Klasse sitzengeblieben: Zwölfjähriger Grundschüler wacht in S-Bahn Depot auf",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2485.html",
