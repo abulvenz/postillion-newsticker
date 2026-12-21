@@ -1,6 +1,63 @@
-export const lastUpdated = "2026-12-18T15:21:46.984Z";
+export const lastUpdated = "2026-12-21T18:14:15.701Z";
 export const tickers = 
 [
+ {
+  "content": "Rasurkunde: Mann in Barbershop öffnet Post aus Flensburg",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2487.html",
+  "creators": [
+   "wrb"
+  ],
+  "num": "2487",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjI7gPgkDDkWJ0ureKxw9ARZ8X0ce7wnrnVPwub-etZEJpu069JbCZFXY50N-xUeN2NKLYAjzhTSEhrhdcP1JrQqV1J6Ao6zOfHIYrWOMovNARsePXuA0jKrLyWivyqUALosh8KJbs-zTSrVeEVudd2EBa4lRbMGUPw209GjoZWSSZKzpRMeaYKGKvLiZuD/w1600/tickerrasurkunde4-2.jpg"
+ },
+ {
+  "content": "Ein Baum von einem Mann: Frau kauft krüppelige Nordmanntanne nur wegen muskulösem Verkäufer",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2487.html",
+  "creators": [
+   "sch"
+  ],
+  "num": "2487"
+ },
+ {
+  "content": "Klau Benz prüder: Taliban ermahnen Mitstreiter, beim Autoknacken keinen Minirock zu tragen",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2487.html",
+  "creators": [
+   "viv"
+  ],
+  "num": "2487"
+ },
+ {
+  "content": "Auslaufartikel: Hundeleine stark reduziert",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2487.html",
+  "creators": [
+   "ttl"
+  ],
+  "num": "2487"
+ },
+ {
+  "content": "Transrapid: Stoiber verspricht Geschlechtsumwandlung in zehn Minuten",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2487.html",
+  "creators": [
+   "wso"
+  ],
+  "num": "2487"
+ },
+ {
+  "content": "Bahnknoten: Herrenlose Geldscheine zwischen Gleisen in Frankfurt/Main gefunden",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2487.html",
+  "creators": [
+   "p2k"
+  ],
+  "num": "2487"
+ },
+ {
+  "content": "Ein Tiefschlag für ihn: Eierpunch austeilender Ex-Boxer darf nicht länger auf Weihnachtsmarkt arbeiten",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2487.html",
+  "creators": [
+   "oga"
+  ],
+  "num": "2487"
+ },
  {
   "content": "Sand-Toupet: Frankreich-Urlauber vergisst Perücke am Strand",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2486.html",
