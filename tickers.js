@@ -1,6 +1,63 @@
-export const lastUpdated = "2026-12-21T18:14:15.701Z";
+export const lastUpdated = "2026-12-23T16:00:25.318Z";
 export const tickers = 
 [
+ {
+  "content": "Voller Tantendrang: Frau manipuliert Verhütungsmethoden ihrer Schwester",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2488.html",
+  "creators": [
+   "p2k"
+  ],
+  "num": "2488",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigYC4Zy7VM3cS577DHWZZxBQ-5vv5gswHF39rMXFd3Rn9m8Gm9IZBTGBtIdPK6oAKcZVC_WFfYV6EpudroadhMSp004myqGja6PDvGx8WvHm_lbq6RwCN8KOImB4IXLLOWf3Vv3P-nWRqLqik2fnjSaKcvgndtDscVODGE0zIZSktdeSo81EEhngCr3GQu/w1600/tickertantendrang.jpg"
+ },
+ {
+  "content": "Makler: Immobilienhai hasst bewohnte Objekte",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2488.html",
+  "creators": [
+   "ttl"
+  ],
+  "num": "2488"
+ },
+ {
+  "content": "Rettungsgase gebildet: Sanitäter furzen sich den Weg frei",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2488.html",
+  "creators": [
+   "s0l"
+  ],
+  "num": "2488"
+ },
+ {
+  "content": "Oh, wie das Glied zerrt: Weihnachtsmann bleibt mit Schritt in Lametta hängen",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2488.html",
+  "creators": [
+   "ca8"
+  ],
+  "num": "2488"
+ },
+ {
+  "content": "Hat sich gewaschen: Mann bekommt Standpauke von Freundin mit Dreckfetisch",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2488.html",
+  "creators": [
+   "tom"
+  ],
+  "num": "2488"
+ },
+ {
+  "content": "Foo-Tour 2: Dave Grohl & Co. werden erneut auf Konzertreise gegangen sein",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2488.html",
+  "creators": [
+   "bfr"
+  ],
+  "num": "2488"
+ },
+ {
+  "content": "Klappert mit den Zähnen: Enkelin heitert frierenden Großvater durch improvisierten Flamencotanz auf",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2488.html",
+  "creators": [
+   "viv"
+  ],
+  "num": "2488"
+ },
  {
   "content": "Rasurkunde: Mann in Barbershop öffnet Post aus Flensburg",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2487.html",
