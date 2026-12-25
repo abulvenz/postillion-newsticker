@@ -1,6 +1,64 @@
-export const lastUpdated = "2026-12-23T16:00:25.318Z";
+export const lastUpdated = "2026-12-25T15:59:38.714Z";
 export const tickers = 
 [
+ {
+  "content": "Mit der ganzen buckligen Verwandtschaft: Glöckner von Notre Dame feiert Weihnachten",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2489.html",
+  "creators": [
+   "mvt"
+  ],
+  "num": "2489",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhU0Vm-Ptgz7_THtGEzjmzetbE8kglXjATxtUyQQVhjAewOTAz9D5y_7nHgnW1W3qJKvAawIitYP2VsOsgKhWFvePO0PGy-w7DpazjkE3Ls2dpvoc7kNLiFrZXI4hM35x_QGXP9eWceM5TafEYIOKrs4mZ1AdMbkLTz6JP2Dz8BsbbVnJBRmmyLZDi5fch-/w1600/tickergloeckner.jpg"
+ },
+ {
+  "content": "Nochmal Glögg gehabt: Besucher von IKEA-Weihnachtsmarkt entgeht knapp Alkoholkontrolle",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2489.html",
+  "creators": [
+   "arc",
+   "tky"
+  ],
+  "num": "2489"
+ },
+ {
+  "content": "Früher war mehr Lammmeter: Opa Hoppenstedt meckert am 24.12. über halbleeren Dönerspieß",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2489.html",
+  "creators": [
+   "wso"
+  ],
+  "num": "2489"
+ },
+ {
+  "content": "Mit nur einem Stern: Heilige Drei Könige bewerten gefundene Krippenunterkunft miserabel",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2489.html",
+  "creators": [
+   "adl"
+  ],
+  "num": "2489"
+ },
+ {
+  "content": "Christmette: Gottesdienstbesucher bringen restliche Buletten von Weihnachtsessen mit",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2489.html",
+  "creators": [
+   "stp"
+  ],
+  "num": "2489"
+ },
+ {
+  "content": "Weihnachten ist reine Nährfansache: Heinz Becker sieht im Fest der Liebe nur Völlerei",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2489.html",
+  "creators": [
+   "bfr"
+  ],
+  "num": "2489"
+ },
+ {
+  "content": "Macht eine Bude nach der anderen: Harry Kane hilft bei Wiederaufbau von Weihnachtsmarkt",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2489.html",
+  "creators": [
+   "dtb"
+  ],
+  "num": "2489"
+ },
  {
   "content": "Voller Tantendrang: Frau manipuliert Verhütungsmethoden ihrer Schwester",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2488.html",
