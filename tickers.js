@@ -1,6 +1,63 @@
-export const lastUpdated = "2026-12-25T15:59:38.714Z";
+export const lastUpdated = "2026-12-28T19:27:41.102Z";
 export const tickers = 
 [
+ {
+  "content": "Die der Polen: Poptitan genießt weltbeste Pierogi",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2490.html",
+  "creators": [
+   "ttl"
+  ],
+  "num": "2490",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJ5j_HnvXGTr_6o8QdcRtzHVdTD-3396pLKmYPB8meF51UvJROyCVm2TVN4kJWIpTjSthkyzebOWvGGlSxe04ME6t0vFTvmz1fRob89TgR-lIlYUv2_j7bzM_1sSdtnbKf704NHBljLZrKCziamU1gni9FD_SJyEj4OC11csW6nAorUD3muzY52HNeGQAm/w1600/tickerpierogie.jpg"
+ },
+ {
+  "content": "Schnee von Gästen: Promi-Wirt versucht alte Kokainaffäre herunterzuspielen",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2490.html",
+  "creators": [
+   "wso"
+  ],
+  "num": "2490"
+ },
+ {
+  "content": "Schon über 70: Rentnerin findet Gefallen an illegalem E-Roller",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2490.html",
+  "creators": [
+   "stp"
+  ],
+  "num": "2490"
+ },
+ {
+  "content": "Feiert AG: Aktionär begießt Firmengründung an Weihnachten",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2490.html",
+  "creators": [
+   "bfr"
+  ],
+  "num": "2490"
+ },
+ {
+  "content": "Da kraust es ihr: Frau muss wieder zum Intimbereich-Waxing",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2490.html",
+  "creators": [
+   "frcx"
+  ],
+  "num": "2490"
+ },
+ {
+  "content": "Marktorte: Fleischpatissier klappert regionale Verkaufsplätze ab",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2490.html",
+  "creators": [
+   "wrb"
+  ],
+  "num": "2490"
+ },
+ {
+  "content": "Feuer ausgebrochen: Gefängnisdirektor gibt Sicherheitslücken zu",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2490.html",
+  "creators": [
+   "oga"
+  ],
+  "num": "2490"
+ },
  {
   "content": "Mit der ganzen buckligen Verwandtschaft: Glöckner von Notre Dame feiert Weihnachten",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2489.html",
