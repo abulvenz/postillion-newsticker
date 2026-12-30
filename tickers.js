@@ -1,6 +1,64 @@
-export const lastUpdated = "2026-12-28T19:27:41.102Z";
+export const lastUpdated = "2026-12-30T16:34:21.921Z";
 export const tickers = 
 [
+ {
+  "content": "Kann er an zwei Händen abzählen: Mann hatte bisher drei Böllerunfälle",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2491.html",
+  "creators": [
+   "sch"
+  ],
+  "num": "2491",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAbbx522bbjpfJOHPQ4Ez6jN7sn4Fkkjd5YFUMQvO816CX-6821tpGE2a2W04MJ7ZhiUoeSN5JDFgQNrXApp5r0anuaT8jMmu53YVGG7XZ2oqYbzkYk22jsrgmxZWY-5j3cU89DkRvmINXNix3vDeX4MUfQgqaQV9qZA1eLAhko1vVF-XI40vXl9vcngGz/w1600/tickerzweihaende2.jpg"
+ },
+ {
+  "content": "Schuhdingsda: Lennart Karl umschreibt 'Schnürsenkel'",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2491.html",
+  "creators": [
+   "ttl",
+   "p2k"
+  ],
+  "num": "2491"
+ },
+ {
+  "content": "Batteriefeuerwerk für 50.000 Euro: Böller-Fan fackelt versehentlich eigenen Tesla ab",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2491.html",
+  "creators": [
+   "wso"
+  ],
+  "num": "2491"
+ },
+ {
+  "content": "Mistet aus: Berliner ermittelt Platzgewinn nach Entrümpelung",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2491.html",
+  "creators": [
+   "wye"
+  ],
+  "num": "2491"
+ },
+ {
+  "content": "Wegen schlechter Führung: Häftling fristlos entlassen",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2491.html",
+  "creators": [
+   "oga"
+  ],
+  "num": "2491"
+ },
+ {
+  "content": "Bohlen-Böller: Verona Pooth mit Knalltrauma in Notaufnahme eingeliefert",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2491.html",
+  "creators": [
+   "frcx"
+  ],
+  "num": "2491"
+ },
+ {
+  "content": "Pub à la Papp': Deutschkanadischer Wirt kann Gerede über seine aus Kartons zusammengeklebte Kneipe nicht mehr hören",
+  "url": "https://www.der-postillon.com/2026/12/newsticker-2491.html",
+  "creators": [
+   "arc"
+  ],
+  "num": "2491"
+ },
  {
   "content": "Die der Polen: Poptitan genießt weltbeste Pierogi",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2490.html",
