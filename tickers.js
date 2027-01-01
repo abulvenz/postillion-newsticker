@@ -1,6 +1,63 @@
-export const lastUpdated = "2026-12-30T16:34:21.921Z";
+export const lastUpdated = "2027-01-01T11:48:56.581Z";
 export const tickers = 
 [
+ {
+  "content": "Fing er ab: Mann spielt Torwart mit brennenden Böllern",
+  "url": "https://www.der-postillon.com/2027/01/newsticker-2492.html",
+  "creators": [
+   "kly"
+  ],
+  "num": "2492",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_sUVan41OgJ7dUtZ9xNbe3lUotmcWbmtK9ICd5MNc4rwcG1ogzpCaM6OKHBI4HPekaD8d16_8bPfFhyc7grXudhlhepUos9L8p4Bq0S9UJ9HvXgGoJvKOeiTii8wQAU30vm7h9ArRPbwLPT99e4VI5SkwCRNRrPQkW-9StlvtlvnCuFGi0eXy1zbRzqL3/w1600/IMG_6275.jpg"
+ },
+ {
+  "content": "Hat ihn sehr bewegt: Patient erhält Nachricht über Tod seines Physiotherapeuten",
+  "url": "https://www.der-postillon.com/2027/01/newsticker-2492.html",
+  "creators": [
+   "p2k"
+  ],
+  "num": "2492"
+ },
+ {
+  "content": "Wirsch leasen: Autoverleih für Choleriker insolvent",
+  "url": "https://www.der-postillon.com/2027/01/newsticker-2492.html",
+  "creators": [
+   "bfr"
+  ],
+  "num": "2492"
+ },
+ {
+  "content": "Nachschlaganfall: Neurologiepatient verlangt schon zum dritten Mal Pudding",
+  "url": "https://www.der-postillon.com/2027/01/newsticker-2492.html",
+  "creators": [
+   "wso"
+  ],
+  "num": "2492"
+ },
+ {
+  "content": "\"Wieviele Finger von Ihnen halte ich hoch?\": Notarzt fragt Verletzten nach Böllerunfall",
+  "url": "https://www.der-postillon.com/2027/01/newsticker-2492.html",
+  "creators": [
+   "dat"
+  ],
+  "num": "2492"
+ },
+ {
+  "content": "Halberstadt-Rat: 20 von 40 Kommunalvertretern erkrankt",
+  "url": "https://www.der-postillon.com/2027/01/newsticker-2492.html",
+  "creators": [
+   "stp"
+  ],
+  "num": "2492"
+ },
+ {
+  "content": "Wird schon schiefgehen: Schuhverkäufer zuversichtlich, Paar mit nur einem Absatz verkauft zu kriegen",
+  "url": "https://www.der-postillon.com/2027/01/newsticker-2492.html",
+  "creators": [
+   "sch"
+  ],
+  "num": "2492"
+ },
  {
   "content": "Kann er an zwei Händen abzählen: Mann hatte bisher drei Böllerunfälle",
   "url": "https://www.der-postillon.com/2026/12/newsticker-2491.html",
@@ -115569,7 +115626,7 @@ export const tickers =
    "sjs"
   ],
   "num": "500",
-  "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uZ9vYQBgMgjSHqxcOrYeZJK9RK02TwRAdcrh2tNYcrbvIDMUxq54GTBVvLkLOeP-9k4DhK84sM8Vgmiyg_Q9VCgzgf9-jH-FzJD7dH2T6MuhALpUo31vemeXCB7Ne5HTwdvJ1W1Q=w1600"
+  "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_t2P4UJBSv5vNy4Ml-G-JpZDGsdwyvu9UwgZFVHXjDRqeKLoipNwoLqzzryd23aiPYVby927Z2R2u84PAtDrGgyQJFme7B5Hn56fmkFpzZXhaLJYkRgi2xlj8o-AVLsJfHcSNb7uA=w1600"
  },
  {
   "content": "Komplizierter Bruch: Ärzte kommen bei Visite auf keinen gemeinsamen Nenner",
